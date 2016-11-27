@@ -14,17 +14,7 @@ Although you can render templates directly from source, we recommend that you co
 
 # Node.js SDK
 
-You can install OxygenMark for Node.js directly using npm:
-
-    npm install oxygenmark
-
-In your code:
-
-    const om = require("oxygenmark");
-    var doc = new om();
-    doc.loadFile("test.omt", {"text": "Hello node!"});
-    console.log(doc.render());
-    doc.destroy();
+See [For Node.js](https://github.com/losfair/OxygenMark/wiki/For-Node.js)
 
 # Python SDK
 
