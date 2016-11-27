@@ -1,0 +1,1 @@
+Currently, it takes ~20 ms for OxygenMark to render a compiled template for 10000 times.
