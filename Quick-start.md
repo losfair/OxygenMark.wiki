@@ -12,9 +12,23 @@ Although you can render templates directly from source, we recommend that you co
 
 **Always compile templates yourself. Using pre-compiled templates may lead to security and stability problems.**
 
+# Node.js SDK
+
+You can install OxygenMark for Node.js directly using npm:
+
+    npm install oxygenmark
+
+In your code:
+
+    const om = require("oxygenmark");
+    var doc = new om();
+    doc.loadFile("test.omt", {"text": "Hello node!"});
+    console.log(doc.render());
+    doc.destroy();
+
 # Python SDK
 
-The Python SDK library is at `OxygenMarkRenderer.py`, which requires `cffi` installed, and `libOxygenMarkRenderer.so` put in the same directory. Python 3 and 2 are both supported for now, but we are going to only support Python 3 in the future.
+The Python SDK library is at `OxygenMarkRenderer.py`, which requires `cffi` installed, and `libOxygenMarkRenderer.so` put in the same directory. Python 3 and 2 are both supported for now, but only Python 3 is planned to be supported in the future.
 
 To render a compiled template:
 
