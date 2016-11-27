@@ -8,7 +8,7 @@ A simple OxygenMark template looks like this:
         div #test => [testText]
         img src="image.png" width="100%" height=[imgHeight]
 
-Given `testText = "This is a test."` and `height = "200px"`, in whole-page mode, this template renders to:
+Given `testText = "This is a test."` and `imgHeight = "200px"`, in whole-page mode, this template renders to:
 
     <!DOCTYPE html>
     <html>
