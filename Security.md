@@ -1,1 +1,3 @@
 While there 'should not' be security risks with running dynamically-generated JavaScript code on Node servers, it's not recommended to run code that is generated from user input on server side. You can always use the `setParams()` and `render()` methods instead.
+
+The OxygenMark renderer does not escape HTML tags in params (if any). That could lead to potential security risks at frontend. You should always escape the params so that they are safe in the generated HTML code.
