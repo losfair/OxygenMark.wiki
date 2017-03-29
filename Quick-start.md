@@ -2,7 +2,7 @@ To compile the `OxygenMark` shared library, you need to have `make` and `g++` in
 
 After git cloning the repository, run `make` in it to build the binaries. Then, copy `libOxygenMark.so` to /usr/lib/ or equivalent locations.
 
-# How to compile templates
+# How to compile templates (deprecated)
 
 Although you can render templates directly from source, we recommend that you compile them for better performance.
 
