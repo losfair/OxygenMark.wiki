@@ -1,0 +1,1 @@
+While there 'should not' be security risks with running dynamically-generated JavaScript code on Node servers, it's not recommended to run code that is generated from user input on server side. You can always use the `setParams()` and `render()` methods instead.
